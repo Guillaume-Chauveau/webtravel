@@ -8,7 +8,7 @@ class Ville(models.Model):
     NomPays = models.CharField(max_length=50)
 
     def __str__(self)-> str:
-        return (self.NomVillle+'('+self.NomPays+')')
+        return (self.NomVille+'('+self.NomPays+')')
 
 class Voyage(models.Model):
     IDVoyge = models.AutoField(primary_key=True)
