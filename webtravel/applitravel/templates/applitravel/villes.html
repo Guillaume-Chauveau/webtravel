@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <title>Les villes</title>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <div>
+                    <a href="/voyages/">Les voyages</a>
+                </div>
+                <div>
+                    <a href="/villes/">Les villes</a>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <h2>Voici les {{villes|length}} villes que nous vous proposons</h2>
+            <ul>
+                {% for voy in villes %}
+                    <li>{{voy.IDVille}} {{voy.NomVille}} , {{voy.NomPays}} </li>
+                {% endfor %}
+            </ul>
+        </main>
+        <footer>
+            (c) Mon agence de villes
+        </footer>
+    </body>
+</html>
